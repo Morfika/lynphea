@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Empty, PageHeader, Panel, Pill, StatCard } from "@/components/ui-bits";
+import { InstagramPostButton } from "@/components/instagram-post-button";
 import { emptyData, money, useStored, type Gasto, type Producto, type Venta } from "@/lib/store";
 
 export const Route = createFileRoute("/dashboard")({
@@ -114,6 +115,7 @@ function DashboardPage() {
         subtitle="Panel general de administración y métricas de negocio"
         action={
           <div className="flex flex-wrap gap-2">
+            <InstagramPostButton />
             <Link to="/ventas">
               <Button className="gap-2 shadow-sm">
                 <ShoppingBag className="h-4 w-4" />
